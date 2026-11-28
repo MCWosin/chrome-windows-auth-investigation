@@ -1,0 +1,4 @@
+*.evtx
+*.raw.xml
+*.original.xml
+.DS_Store
